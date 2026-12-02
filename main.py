@@ -1,14 +1,17 @@
 """Worst Excuse for Missing the 9AM Standup.
 
 Writes one deadpan Slack sentence to /output/entry.txt.
+
+The excuse: awake and on time, but waiting for a 9:30 standup that only
+existed at the sender's last job — eight months ago.
 """
 
 import os
 import tempfile
 
 EXCUSE = (
-    "Sorry I missed standup \u2014 I joined at 9:00, sat on mute for twenty "
-    "minutes, and only then realised I was alone in yesterday's meeting link."
+    "I was awake at 9:00, I just sat waiting for standup to start at 9:30 "
+    "like it did at my last job \u2014 I\u2019ve worked here for eight months."
 )
 
 
